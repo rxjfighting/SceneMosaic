@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rxjfighting.github.io/SceneMosaic/sitemap.xml
